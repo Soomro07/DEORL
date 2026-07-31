@@ -562,7 +562,7 @@ net = load_demo_agent()
 
 st.markdown("""
 <div class="hero">
-  <h1>🩺 DE-ORL Diabetes Treatment Optimizer</h1>
+  <h1>DE-ORL Diabetes Treatment Optimizer</h1>
   <p>Diffusion-Enhanced Offline Reinforcement Learning</p>
   <div style="margin-top:10px;">
     <span class="pill">AZT1D 2025</span>

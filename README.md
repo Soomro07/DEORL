@@ -244,8 +244,8 @@ This is a personal portfolio project demonstrating a research methodology. It is
 
 ## Author
 
-**Anam Nawaz**
-[GitHub](https://github.com/Soomro07) · [LinkedIn](https://linkedin.com/in/)
+**Abdulkareem**
+[GitHub](https://github.com/Soomro07) · [LinkedIn](www.linkedin.com/in/abdul-kareem-soomro-91624aa6)
 
 ---
 

@@ -926,7 +926,4 @@ because low blood sugar can be immediately fatal.
 """)
 
     st.markdown("---")
-    st.caption(
-        "MS Thesis · Anam Nawaz · CIIT/FA24-RMT-010/ISB · "
-        "Supervisor: Dr. Amna Nazeer · COMSATS University Islamabad · 2026"
-    )
+   

@@ -1,0 +1,7 @@
+Metric,AZT1D Behaviour (train),Rule-Based,DE-ORL (Ours)
+Time-In-Range (%)    [>70%],78.4,92.76 ± 10.58,98.90 ± 1.36
+Time-Below-Range (%) [<4%] ,1.6,0.00 ± 0.00,0.00 ± 0.00
+Mean Glucose (mg/dL)       ,146.0,129.83 ± 23.07,118.28 ± 14.29
+Hypoglycaemia (%)          ,1.6,0.00 ± 0.00,0.00 ± 0.00
+Hyperglycaemia (%)         ,20.0,7.24 ± 10.58,1.10 ± 1.36
+GMI / est. HbA1c (%)       ,6.8,6.42 ± 0.55,6.14 ± 0.34
